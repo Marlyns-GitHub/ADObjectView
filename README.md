@@ -30,8 +30,6 @@ It's simple, just download the script for the security reason, it can be blocked
 To unblock the script using the PowerShell command : unblock-file ADViewObject.ps1
 after that, run the script .\ADObjectView.ps1
 
-https://github.com/Marlyns-GitHub/ADObjectView/blob/main/picture/ADObjectView_01
-
 # Conlusion
 
 We know that the age of some Domain controller is over ten years and some accounts also have this age with excessive privilege.
