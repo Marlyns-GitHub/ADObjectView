@@ -36,7 +36,7 @@ after that, run the script .\ADObjectView.ps1
 
 # Light Mode
 
-<img width="1920" height="956" alt="ADObjectView_01" src="https://github.com/user-attachments/assets/6c86af2d-847d-496d-9b2f-99b8cb686b49" />
+![alt text](image-1.png)
 
 # Conlusion
 
