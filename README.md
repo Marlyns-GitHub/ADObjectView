@@ -31,9 +31,11 @@ To unblock the script using the PowerShell command : unblock-file ADViewObject.p
 after that, run the script .\ADObjectView.ps1
 
 # Dark Mode
-<img width="1920" height="953" alt="ADObjectView_00" src="https://github.com/user-attachments/assets/d446e6eb-1f63-4099-8fee-262f9fb1785d" />
+
+![alt text](image.png)
 
 # Light Mode
+
 <img width="1920" height="956" alt="ADObjectView_01" src="https://github.com/user-attachments/assets/6c86af2d-847d-496d-9b2f-99b8cb686b49" />
 
 # Conlusion
